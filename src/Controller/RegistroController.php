@@ -10,6 +10,7 @@ use Symfony\Component\Routing\Attribute\Route;
 
 final class RegistroController extends AbstractController
 {
+    #[Route('/')]
     #[Route('/registro', name: 'app_registro')]
     public function index(Request $request): Response
     {

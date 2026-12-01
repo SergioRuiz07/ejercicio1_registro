@@ -8,14 +8,14 @@
     {# data-turbo="false": el formulario se envía de forma normal (sin Turbo)
        para poder mostrar los datos recibidos en esta misma página #}
     {{ form_start(formulario, {attr: {'data-turbo': 'false'}}) }}
-        {{ form_row(formulario.nombre) }}
-        {{ form_row(formulario.email) }}
-        {{ form_row(formulario.password) }}
-        {{ form_row(formulario.edad) }}
-        {{ form_row(formulario.fecha_nacimiento) }}
-        {{ form_row(formulario.genero) }}
-        {{ form_row(formulario.acepta_condiciones) }}
-        {{ form_row(formulario.enviar) }}
+    {{ form_row(formulario.nombre) }}
+    {{ form_row(formulario.email) }}
+    {{ form_row(formulario.password) }}
+    {{ form_row(formulario.edad) }}
+    {{ form_row(formulario.fecha_nacimiento) }}
+    {{ form_row(formulario.genero) }}
+    {{ form_row(formulario.acepta_condiciones) }}
+    {{ form_row(formulario.enviar) }}
     {{ form_end(formulario) }}
 
     {% if datos %}

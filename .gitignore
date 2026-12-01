@@ -1,6 +1,5 @@
 
 ###> symfony/framework-bundle ###
-.env
 /.env.local
 /.env.local.php
 /.env.*.local
@@ -9,6 +8,11 @@
 /var/
 /vendor/
 ###< symfony/framework-bundle ###
+
+###> Docker ###
+# Variables reales de Docker (contraseñas): NO se suben a Git
+/.env.docker
+###< Docker ###
 
 ###> phpunit/phpunit ###
 /phpunit.xml
@@ -19,6 +23,11 @@
 /public/assets/
 /assets/vendor/
 ###< symfony/asset-mapper ###
+
+###> Ficheros subidos por los usuarios ###
+/public/uploads/*
+!/public/uploads/.gitkeep
+###< Ficheros subidos por los usuarios ###
 
 ###> IDE ###
 /.idea/
