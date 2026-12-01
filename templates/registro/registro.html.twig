@@ -1,0 +1,33 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Registro de usuario{% endblock %}
+
+{% block body %}
+    <h1>Registro de usuario</h1>
+
+    {# data-turbo="false": el formulario se envía de forma normal (sin Turbo)
+       para poder mostrar los datos recibidos en esta misma página #}
+    {{ form_start(formulario, {attr: {'data-turbo': 'false'}}) }}
+        {{ form_row(formulario.nombre) }}
+        {{ form_row(formulario.email) }}
+        {{ form_row(formulario.password) }}
+        {{ form_row(formulario.edad) }}
+        {{ form_row(formulario.fecha_nacimiento) }}
+        {{ form_row(formulario.genero) }}
+        {{ form_row(formulario.acepta_condiciones) }}
+        {{ form_row(formulario.enviar) }}
+    {{ form_end(formulario) }}
+
+    {% if datos %}
+        <h2>Datos recibidos en el controlador</h2>
+        <table border="1" cellpadding="6">
+            <tr><th>Nombre</th><td>{{ datos.nombre }}</td></tr>
+            <tr><th>Email</th><td>{{ datos.email }}</td></tr>
+            <tr><th>Contraseña</th><td>{{ datos.password }}</td></tr>
+            <tr><th>Edad</th><td>{{ datos.edad }}</td></tr>
+            <tr><th>Fecha de nacimiento</th><td>{{ datos.fecha_nacimiento|date('d/m/Y') }}</td></tr>
+            <tr><th>Género</th><td>{{ datos.genero }}</td></tr>
+            <tr><th>Acepta condiciones</th><td>{{ datos.acepta_condiciones ? 'Sí' : 'No' }}</td></tr>
+        </table>
+    {% endif %}
+{% endblock %}

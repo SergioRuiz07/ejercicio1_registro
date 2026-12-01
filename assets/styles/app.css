@@ -1,0 +1,66 @@
+body {
+    background-color: skyblue;
+    font-family: sans-serif;
+}
+
+.contenedor {
+    max-width: 600px;
+    margin: 2em auto;
+    background: white;
+    padding: 1.5em 2em;
+    border-radius: 8px;
+}
+
+form div {
+    margin-bottom: 0.8em;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"], input[type="password"],
+input[type="number"], select, textarea {
+    width: 100%;
+    padding: 0.4em;
+    box-sizing: border-box;
+}
+
+/* Los checkbox con la etiqueta al lado */
+input[type="checkbox"] + label,
+label:has(input[type="checkbox"]) {
+    display: inline;
+}
+
+button, .boton {
+    padding: 0.5em 1em;
+    margin-right: 0.5em;
+    cursor: pointer;
+    background: #1e6fb8;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.boton-secundario {
+    background: #777;
+}
+
+/* Errores de validación que pinta form_errors() */
+ul li {
+    color: inherit;
+}
+form ul {
+    color: #b00020;
+    padding-left: 1.2em;
+}
+
+.flash {
+    padding: 0.6em 1em;
+    border-radius: 4px;
+}
+.flash-success { background: #d4edda; color: #155724; }
+.flash-error   { background: #f8d7da; color: #721c24; }
