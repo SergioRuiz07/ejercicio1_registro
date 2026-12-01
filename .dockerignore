@@ -1,0 +1,38 @@
+# =====================================================================
+# .dockerignore: lo que NO se copia al construir la imagen
+# =====================================================================
+
+# --- Se generan dentro de la imagen (etapa build) ---
+vendor/
+var/
+public/bundles/
+public/assets/
+assets/vendor/
+node_modules/
+
+# --- Git y editores ---
+.git/
+.gitignore
+.idea/
+.vscode/
+*.swp
+
+# --- Secretos y variables locales ---
+.env.local
+.env.local.php
+.env.*.local
+.env.docker
+
+# --- Datos de usuarios (no son código) ---
+public/uploads/
+
+# --- Ficheros de Docker y documentación (no hacen falta dentro) ---
+Dockerfile
+.dockerignore
+docker-compose.yml
+README.md
+
+# --- Tests ---
+tests/
+phpunit.dist.xml
+.phpunit.cache/
